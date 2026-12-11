@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions about JOSH
+    url: https://github.com/josh-journal/josh/issues
+    about: Issues in this repository are opened by JOSH editors only. Ask questions in the main repository.
+  - name: Get involved as an author, reviewer or editor
+    url: https://josh-journal.online/#get-involved
+    about: Express your interest in taking part in the JOSH pilot.
