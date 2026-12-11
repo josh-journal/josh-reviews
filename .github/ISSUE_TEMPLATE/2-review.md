@@ -12,6 +12,7 @@ labels: ["review", "hardware-metapaper", "pilot"]
 **Submitting author:** <!--author-handle-->@GITHUB_HANDLE<!--end-author-handle--> (<a href="https://orcid.org/ORCID_ID">AUTHOR NAME</a>)
 **Repository:** <!--target-repository-->https://github.com/OWNER/REPOSITORY<!--end-target-repository-->
 **Branch with paper.md** (empty if default branch): <!--branch--><!--end-branch-->
+**Paper path:** <!--paper-path-->paper.md<!--end-paper-path-->
 **Version:** <!--version-->VERSION_TAG<!--end-version-->
 **Contribution type:** <!--contribution-type-->hardware-metapaper<!--end-contribution-type-->
 **Editor:** <!--editor-->@EDITOR_HANDLE<!--end-editor-->
@@ -29,8 +30,8 @@ This is a **pilot review**. It tests the JOSH [review framework](https://josh-jo
 
 @REVIEWER_1 and @REVIEWER_2, thank you for reviewing. Each of you completes a separate checklist:
 
-1. Open the [reviewer checklist](https://github.com/josh-journal/josh-reviews/blob/main/.buffy/templates/reviewer_checklist.md?plain=1), copy its content and post it **as a new comment in this issue**, replacing `{{sender}}` with your handle and the other placeholders with the submission details.
-2. Tick items in your own comment as you go (you can edit it at any time).
+1. Post a new comment in this issue containing only `@josh-editorialbot generate my checklist`. The bot replaces it with your [reviewer checklist](https://github.com/josh-journal/josh-reviews/blob/main/.buffy/templates/reviewer_checklist.md?plain=1) and links it below. It only works for the reviewers listed in the header.
+2. Tick items in your own checklist comment as you go (you can edit it at any time).
 3. Be explicit about what you **inspected**, **executed/tested** or **independently reproduced**. Physical reproduction is not required unless agreed with the editor.
 
 Please read the [reviewer guidelines](https://josh-journal.github.io/josh/reviewer_guidelines.html). Disclose any conflict of interest privately to `contact@josh-journal.online` before starting. Questions: ask @EDITOR_HANDLE here.
@@ -40,6 +41,5 @@ Please read the [reviewer guidelines](https://josh-journal.github.io/josh/review
 ## Checklists
 
 <!--checklist-comments-->
-- @REVIEWER_1: checklist pending
-- @REVIEWER_2: checklist pending
+Pending: added by the bot when each reviewer generates their checklist.
 <!--end-checklist-comments-->

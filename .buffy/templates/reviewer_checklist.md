@@ -1,8 +1,6 @@
 ## Review checklist for @{{sender}}
 
-<!-- Pilot: copy this checklist into a new comment in the review issue, replace
-     the placeholders and tick items in your own comment. Mark an item that does
-     not apply as checked and add "(N/A: reason)". -->
+<!-- Mark an item that does not apply as checked and add "(N/A: reason)". -->
 
 ### Conduct, conflicts and AI
 

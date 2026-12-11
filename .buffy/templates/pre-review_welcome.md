@@ -1,5 +1,5 @@
-Hello, and thank you for taking part in the JOSH pilot.
+Hello, and thank you for taking part in the JOSH pilot. I'm the JOSH editorial bot.
 
-During the pilot, editors manage this issue by hand; an editorial bot will take over these steps later. The editor will post the screening outcome here and, if the submission proceeds, invite at least two reviewers and open the review issue.
+I am checking the references of the paper and generating a draft PDF; the results will be posted here shortly. The editor will post the screening outcome in this issue and, if the submission proceeds, invite at least two reviewers and open the review issue.
 
-Please keep this thread public and professional, and send anything confidential to `contact@josh-journal.online`.
+Type `@josh-editorialbot help` to list the commands I understand. Please keep this thread public and professional, and send anything confidential to `contact@josh-journal.online`.

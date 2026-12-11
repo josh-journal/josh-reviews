@@ -1,3 +1,11 @@
-Hello all, and welcome to this JOSH pilot review.
+Hello all, and welcome to this JOSH pilot review. I'm the JOSH editorial bot.
 
-Each reviewer posts their own copy of the [reviewer checklist](https://github.com/josh-journal/josh-reviews/blob/main/.buffy/templates/reviewer_checklist.md?plain=1) as a comment in this issue and ticks items as they go. Please open detailed problems as issues in the submitted repository and link them here.
+**Reviewers:** post a new comment containing only
+
+```text
+@josh-editorialbot generate my checklist
+```
+
+and I will turn it into your own copy of the reviewer checklist, which you can tick as you go. Please open detailed problems as issues in the submitted repository and link them here.
+
+Type `@josh-editorialbot help` to list all commands, or `@josh-editorialbot generate pdf` to rebuild the draft PDF.

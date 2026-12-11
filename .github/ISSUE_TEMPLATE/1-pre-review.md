@@ -12,6 +12,7 @@ labels: ["pre-review", "hardware-metapaper", "pilot"]
 **Submitting author:** <!--author-handle-->@GITHUB_HANDLE<!--end-author-handle--> (<a href="https://orcid.org/ORCID_ID">AUTHOR NAME</a>)
 **Repository:** <!--target-repository-->https://github.com/OWNER/REPOSITORY<!--end-target-repository-->
 **Branch with paper.md** (empty if default branch): <!--branch--><!--end-branch-->
+**Paper path:** <!--paper-path-->paper.md<!--end-paper-path-->
 **Version:** <!--version-->VERSION_TAG<!--end-version-->
 **Contribution type:** <!--contribution-type-->hardware-metapaper<!--end-contribution-type-->
 **Editor:** <!--editor-->Pending<!--end-editor-->
@@ -35,4 +36,4 @@ Thank you for taking part in the JOSH pilot, @GITHUB_HANDLE. This issue is used 
 
 ## Editor instructions
 
-Follow the [pilot workflow](https://github.com/josh-journal/josh-reviews/blob/main/PILOT_WORKFLOW.md). Record each reviewer's coverage (design/fabrication, methods and evidence, research application, specialist safety) and confirm conflicts of interest privately before assigning them.
+Follow the [pilot workflow](https://github.com/josh-journal/josh-reviews/blob/main/PILOT_WORKFLOW.md). Type `@josh-editorialbot help` for the bot commands; when this issue is opened the bot checks the references and generates the draft PDF. Record each reviewer's coverage (design/fabrication, methods and evidence, research application, specialist safety) and confirm conflicts of interest privately before assigning them.
