@@ -7,7 +7,7 @@
 
 This repository holds the public review records of the
 [Journal of Open Source Hardware](https://josh-journal.online), an independent
-initiative for peer-reviewed open-source hardware used in research. JOSH is not
+journal for peer-reviewed open-source hardware used in research. JOSH is not
 affiliated with Open Journals.
 
 JOSH is a **journal in formation**. The reviews here are part of a **pilot**
