@@ -2,12 +2,12 @@
 
 During the pilot, editors open the review issues in this repository by hand and
 the editorial bot, `@josh-editorialbot`, handles the routine steps (see
-[bot commands](#bot-commands)). The steps mirror the JOSS editorial process. The policies applied are pilot drafts: see the
-[editorial workflow](https://josh-journal.github.io/josh/editorial_workflow.html),
-[editor guidelines](https://josh-journal.github.io/josh/editing.html) and
-[review framework](https://josh-journal.github.io/josh/review_criteria.html).
+[bot commands](#bot-commands)). The steps mirror the JOSS editorial process. The policies applied are published in the JOSH documentation: see the
+[editorial workflow](https://josh-journal.github.io/josh/editors/workflow.html),
+[editor guidelines](https://josh-journal.github.io/josh/editors/index.html) and
+[review framework](https://josh-journal.github.io/josh/reviewers/review-criteria.html).
 
-**Pilot scope:** hardware metapapers only.
+**Pilot scope:** one article type, the hardware paper ([template](https://josh-journal.github.io/josh/authors/paper-template.html)). The review answers four questions: can the hardware be understood, rebuilt, shown to work as claimed and reused?
 
 ## 1. Receive the submission (private)
 
@@ -15,6 +15,7 @@ The author sends, through the interest form or by email to
 `contact@josh-journal.online`: repository URL, branch with `paper.md` (if not
 the default), version tag, and any conflicts of interest. Personal data and
 conflicts stay in the private editorial log, never in public issues.
+Confidential matters follow the [confidential channel](https://josh-journal.github.io/josh/about/conflicts-of-interest.html#confidential-channel).
 
 ## 2. Pre-review
 
@@ -55,8 +56,9 @@ conflicts stay in the private editorial log, never in public issues.
 ## 5. Revision and decision
 
 1. When both checklists are complete, synthesise the reviews: consensus,
-   disagreements, mandatory revisions and claims that need qualification. Do
-   not decide by vote.
+   disagreements, mandatory revisions and claims that need qualification, and
+   both reviewers' **rebuildability judgements** and evidence levels. Do not
+   decide by vote.
 2. Post the [post-review checklist](.buffy/templates/post-review_checklist.md)
    and wait for the authors' final release and Zenodo DOI.
 3. Update the header: `@josh-editorialbot set v1.2.0 as version` and
@@ -71,7 +73,8 @@ conflicts stay in the private editorial log, never in public issues.
 
 For each submission, record in the private editorial log: date of every stage,
 editor and reviewer hours, evidence level reached by each reviewer, build
-status, checklist items that caused confusion, and problems found. This feeds
+status, rebuildability judgements, checklist items that caused confusion, and
+problems found. This feeds
 the pilot report.
 
 ## Bot commands
@@ -101,7 +104,6 @@ closed by the bot with the [close message](.buffy/templates/close.md).
 |---|---|
 | `pre-review` / `review` | Stage of the issue |
 | `pilot` | All pilot submissions |
-| `hardware-metapaper` | Contribution type |
 | `waitlisted` | Waiting for an editor or reviewers |
 | `paused` | Review paused at the authors' request |
 | `accepted` / `rejected` | Final decision |

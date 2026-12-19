@@ -2,7 +2,7 @@
 name: "[Editors only] Review"
 about: Opened by a JOSH editor to start the open review with at least two reviewers.
 title: "[REVIEW]: TITLE OF THE SUBMISSION"
-labels: ["review", "hardware-metapaper", "pilot"]
+labels: ["review", "pilot"]
 ---
 
 <!-- EDITORS: replace every UPPER-CASE placeholder and keep the HTML comment
@@ -14,7 +14,6 @@ labels: ["review", "hardware-metapaper", "pilot"]
 **Branch with paper.md** (empty if default branch): <!--branch--><!--end-branch-->
 **Paper path:** <!--paper-path-->paper.md<!--end-paper-path-->
 **Version:** <!--version-->VERSION_TAG<!--end-version-->
-**Contribution type:** <!--contribution-type-->hardware-metapaper<!--end-contribution-type-->
 **Editor:** <!--editor-->@EDITOR_HANDLE<!--end-editor-->
 **Reviewers:** <!--reviewers-list-->@REVIEWER_1, @REVIEWER_2<!--end-reviewers-list-->
 **Archive:** <!--archive-->Pending<!--end-archive-->
@@ -24,7 +23,7 @@ labels: ["review", "hardware-metapaper", "pilot"]
 
 Please avoid lengthy discussions of specific problems in this thread. Instead, open an issue in the <a href="https://github.com/OWNER/REPOSITORY" target="_blank">submitted repository</a> and link it here, especially for issues that block acceptance.
 
-This is a **pilot review**. It tests the JOSH [review framework](https://josh-journal.github.io/josh/review_criteria.html); acceptance does not yet produce an article DOI.
+This is a **pilot review**. It tests the JOSH [review framework](https://josh-journal.github.io/josh/reviewers/review-criteria.html); acceptance does not yet produce an article DOI.
 
 ## Reviewer instructions
 
@@ -34,7 +33,7 @@ This is a **pilot review**. It tests the JOSH [review framework](https://josh-jo
 2. Tick items in your own checklist comment as you go (you can edit it at any time).
 3. Be explicit about what you **inspected**, **executed/tested** or **independently reproduced**. Physical reproduction is not required unless agreed with the editor.
 
-Please read the [reviewer guidelines](https://josh-journal.github.io/josh/reviewer_guidelines.html). Disclose any conflict of interest privately to `contact@josh-journal.online` before starting. Questions: ask @EDITOR_HANDLE here.
+Please read the [reviewer guidelines](https://josh-journal.github.io/josh/reviewers/index.html). Disclose any conflict of interest privately to `contact@josh-journal.online` before starting. Questions: ask @EDITOR_HANDLE here.
 
 ✨ **Please start when you are able; we expect the review to take about 4–6 weeks.** ✨
 

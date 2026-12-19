@@ -19,9 +19,6 @@ label "paused"             "d4c5f9" "Review paused at the authors' request"
 label "accepted"           "1d76db" "Accepted in the pilot"
 label "rejected"           "b60205" "Rejected or out of scope"
 
-# Contribution type
-label "hardware-metapaper" "5319e7" "Hardware metapaper"
-
 # Technical areas
 label "electronics"        "f9d0c4" "Electronics, PCB design"
 label "mechanical"         "f9d0c4" "Mechanical design, CAD, fabrication"

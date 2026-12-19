@@ -2,7 +2,7 @@
 name: "[Editors only] Pre-review"
 about: Opened by a JOSH editor after a submission passes the initial screening.
 title: "[PRE REVIEW]: TITLE OF THE SUBMISSION"
-labels: ["pre-review", "hardware-metapaper", "pilot"]
+labels: ["pre-review", "pilot"]
 ---
 
 <!-- EDITORS: replace every UPPER-CASE placeholder. Keep the HTML comment
@@ -14,18 +14,17 @@ labels: ["pre-review", "hardware-metapaper", "pilot"]
 **Branch with paper.md** (empty if default branch): <!--branch--><!--end-branch-->
 **Paper path:** <!--paper-path-->paper.md<!--end-paper-path-->
 **Version:** <!--version-->VERSION_TAG<!--end-version-->
-**Contribution type:** <!--contribution-type-->hardware-metapaper<!--end-contribution-type-->
 **Editor:** <!--editor-->Pending<!--end-editor-->
 **Reviewers:** <!--reviewers-list-->Pending<!--end-reviewers-list-->
 **Managing EiC:** EIC NAME
 
 ## Screening (editor)
 
-- [ ] **Scope:** hardware relevant to research or research infrastructure, with a benefit beyond cost reduction ([scope](https://josh-journal.github.io/josh/scope.html)).
+- [ ] **Scope:** hardware relevant to research or research infrastructure, with a benefit beyond cost reduction ([scope](https://josh-journal.github.io/josh/about/aims-and-scope.html)).
 - [ ] **Public maturity:** the repository has been public for at least six months, with evidence of relevant activity.
 - [ ] **Openness:** editable design sources and licences for hardware, firmware/software, documentation and data are present.
 - [ ] **Minimum documentation:** BOM, build or assembly instructions, test evidence and safety/limitations statement are present or their absence is justified.
-- [ ] **Manuscript:** `paper.md` and `paper.bib` follow the [hardware metapaper template](https://josh-journal.github.io/josh/templates/hardware-metapaper.html) and are within 750–3,000 words.
+- [ ] **Manuscript:** `paper.md` and `paper.bib` follow the [hardware paper template](https://josh-journal.github.io/josh/authors/paper-template.html) and are within 750–3,000 words.
 - [ ] **Risk profile:** no safety-critical aspect that the pilot cannot review responsibly.
 
 Screening outcome: PENDING (proceed / return for completion / out of scope, with reasons).

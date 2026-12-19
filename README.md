@@ -11,7 +11,7 @@ initiative for peer-reviewed open-source hardware used in research. JOSH is not
 affiliated with Open Journals.
 
 JOSH is a **journal in formation**. The reviews here are part of a **pilot**
-that tests the [hardware review framework](https://josh-journal.github.io/josh/review_criteria.html):
+that tests the [hardware review framework](https://josh-journal.github.io/josh/reviewers/review-criteria.html):
 they are not publications with article DOIs, and the editorial policies are
 drafts being validated with the community.
 
@@ -28,7 +28,7 @@ Each submission has two public issues:
    hardware repository and linked from the review.
 
 Editors follow the [pilot workflow](PILOT_WORKFLOW.md). Reviewers should read
-the [reviewer guidelines](https://josh-journal.github.io/josh/reviewer_guidelines.html).
+the [reviewer guidelines](https://josh-journal.github.io/josh/reviewers/index.html).
 
 ## Privacy
 
@@ -39,7 +39,7 @@ information in issues or comments; send them to `contact@josh-journal.online`.
 ## Code of conduct
 
 Everyone taking part in JOSH reviews follows the
-[JOSH code of conduct](https://josh-journal.github.io/josh/CODE_OF_CONDUCT.html).
+[JOSH code of conduct](https://josh-journal.github.io/josh/about/code-of-conduct.html).
 Report problems to `contact@josh-journal.online`.
 
 ## Licence and attribution
